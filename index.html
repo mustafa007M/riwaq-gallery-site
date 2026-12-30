@@ -1,60 +1,19 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f0e8">
-  <title>رواق — معرض الفن والتصميم</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="رواق، الرئيسية">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 39V20a17 17 0 0 1 34 0v19M12 39V21a10 10 0 0 1 20 0v18M19 39V22a3 3 0 0 1 6 0v17"/></svg>
-        <span>رواق <small>RIWAQ GALLERY</small></span>
-      </a>
-      <nav aria-label="التنقل الرئيسي"><a href="#top">الرئيسية</a><a href="#gallery">المعرض</a></nav>
-    </div>
-  </header>
-  <main id="top">
-    <section class="hero container">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="dot"></span> معرض مستقل للفن والتصميم</div>
-        <h1>مساحة للأفكار<br><em>المرئية.</em></h1>
-        <p>مجموعة من الرسومات والتجارب البصرية والتصاميم، مع مساحة خاصة لعرض أعمالك وإبداعك.</p>
-        <a class="explore" href="#gallery">تصفح المعرض <span>↓</span></a>
-      </div>
-      <div class="feature feature-empty">
-        <div class="feature-label"><span class="feature-tag">مساحة العرض</span><span>RIWAQ / GALLERY</span></div>
-        <div class="arch-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="feature-caption"><strong>معرضك الخاص</strong><span>أضف أعمالك</span></div>
-      </div>
-    </section>
-    <section class="gallery-section" id="gallery">
-      <div class="container">
-        <div class="gallery-heading"><div><div class="eyebrow muted">01 / COLLECTION</div><h2>المعرض البصري</h2></div><span id="count" class="count"></span></div>
-        <div class="filters" role="group" aria-label="تصفية الأعمال">
-          <button class="selected" data-filter="الكل">الكل</button>
-          <button data-filter="رسومات">رسومات</button>
-          <button data-filter="تصميم">تصميم</button>
-          <button data-filter="تجريد">تجريد</button>
-        </div>
-        <div id="cards" class="gallery-grid"></div>
-        <div id="empty-gallery" class="empty-gallery" hidden>
-          <span aria-hidden="true">＋</span><h3>المعرض بانتظار أعمالك</h3>
-          <p>ستظهر الأعمال هنا عند نشرها.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="container">رواق <span>معرض الفن والتصميم</span></div></footer>
-  <dialog id="lightbox" class="lightbox">
-    <button class="close" data-close="lightbox" aria-label="إغلاق">×</button>
-    <img id="large-image" alt="">
-    <div class="lightbox-info"><div><h3 id="large-title"></h3><p id="large-category"></p></div><div class="arrows"><button id="prev" aria-label="السابق">→</button><button id="next" aria-label="التالي">←</button></div></div>
-  </dialog>
-  <script src="artworks.js"></script>
-  <script src="gallery.js"></script>
-</body>
-</html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f0e8"><title>رواق — معرض الفن والتصميم</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="site-header"><div class="container header-inner"><a class="brand" href="#top" aria-label="رواق، الرئيسية"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 39V20a17 17 0 0 1 34 0v19M12 39V21a10 10 0 0 1 20 0v18M19 39V22a3 3 0 0 1 6 0v17"/></svg><span>رواق <small>RIWAQ GALLERY</small></span></a><nav aria-label="التنقل الرئيسي"><a href="#top">الرئيسية</a><a href="#gallery">المعرض</a></nav></div></header>
+<main id="top"><section class="hero container"><div class="hero-copy"><div class="eyebrow"><span class="dot"></span> معرض مستقل للفن والتصميم</div><h1>مساحة للأفكار<br><em>المرئية.</em></h1><p>مجموعة من الرسومات والتجارب البصرية والتصاميم.</p><a class="explore" href="#gallery">تصفح المعرض <span>↓</span></a></div><div class="feature feature-empty"><div class="feature-label"><span class="feature-tag">مساحة العرض</span><span>RIWAQ / GALLERY</span></div><div class="arch-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="feature-caption"><strong>معرض رواق</strong><span>الفن والتصميم</span></div></div></section>
+<section class="gallery-section" id="gallery"><div class="container"><div class="gallery-heading"><div><div class="eyebrow muted">01 / COLLECTION</div><h2>المعرض البصري</h2></div><span id="count" class="count"></span></div><div class="filters" role="group" aria-label="تصفية الأعمال"><button data-filter="الكل">الكل</button><button data-filter="رسومات">رسومات</button><button class="selected" data-filter="تصميم">تصميم</button><button data-filter="تجريد">تجريد</button></div><div id="cards" class="gallery-grid"></div><div id="empty-gallery" class="empty-gallery" hidden><h3>لا توجد أعمال في هذا التصنيف حاليًا</h3></div></div></section></main>
+<footer><div class="container">رواق <span>معرض الفن والتصميم</span></div></footer>
+<dialog id="lightbox" class="lightbox"><button class="close" id="close" aria-label="إغلاق">×</button><img id="large-image" alt=""><div class="lightbox-info"><div><h3 id="large-title"></h3><p id="large-category"></p></div><div class="arrows"><button id="prev" aria-label="السابق">→</button><button id="next" aria-label="التالي">←</button></div></div></dialog>
+<script>
+const names = ["5262819192858154860.jpg","5413456318834014057.jpg","5413456318834014058.jpg","5413456318834014059.jpg","5413456318834014060.jpg","5413456318834014061.jpg","5413456318834014062.jpg"];
+const raw = 'https://raw.githubusercontent.com/mustafa007M/riwaq-gallery-site/635d99dd5f3a20e8bd50007de40b32c17cd1f2f1/';
+let works = names.map(name => ({title:name.replace(/\.[^.]+$/,''),category:'تصميم',src:raw+encodeURIComponent(name),name}));
+let filter='تصميم', shown=[], current=0;
+const el=id=>document.getElementById(id);
+function render(){shown=works.filter(w=>filter==='الكل'||w.category===filter);el('cards').replaceChildren();el('count').textContent=shown.length+' أعمال';el('empty-gallery').hidden=shown.length>0;shown.forEach((w,i)=>{const b=document.createElement('button');b.className='art-card';const p=document.createElement('div');p.className='picture';const img=document.createElement('img');img.src=w.src;img.alt=w.title;img.loading='lazy';const arrow=document.createElement('span');arrow.className='card-arrow';arrow.textContent='↗';p.append(img,arrow);const meta=document.createElement('div');meta.className='card-meta';const title=document.createElement('strong');title.textContent=w.title;const cat=document.createElement('span');cat.textContent=w.category;meta.append(title,cat);b.append(p,meta);b.onclick=()=>{current=i;show();el('lightbox').showModal()};el('cards').append(b)})}
+function show(){const w=shown[current];if(!w)return;el('large-image').src=w.src;el('large-image').alt=w.title;el('large-title').textContent=w.title;el('large-category').textContent=w.category}
+function step(n){if(!shown.length)return;current=(current+n+shown.length)%shown.length;show()}
+document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('selected',x===b));render()});el('close').onclick=()=>el('lightbox').close();el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1);el('lightbox').onkeydown=e=>{if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)};render();
+fetch('https://api.github.com/repos/mustafa007M/riwaq-gallery-site/contents/').then(r=>r.ok?r.json():[]).then(files=>{if(!Array.isArray(files))return;let changed=false;files.filter(f=>f.type==='file'&&/\.(jpe?g|png|webp|gif|avif)$/i.test(f.name)).forEach(f=>{if(works.some(w=>w.name===f.name))return;const title=f.name.replace(/\.[^.]+$/,'');works.push({name:f.name,title,category:/^abstract-/i.test(title)?'تجريد':/^draw-/i.test(title)?'رسومات':'تصميم',src:f.download_url});changed=true});if(changed)render()}).catch(()=>{});
+</script></body></html>

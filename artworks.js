@@ -13,7 +13,7 @@ fetch('https://api.github.com/repos/mustafa007M/riwaq-gallery-site/contents/')
     images.sort((a, b) => a.name.localeCompare(b.name));
     for (const file of images) {
       const name = file.name.replace(/\.[^.]+$/, '');
-      const category = /^design-/i.test(name) ? 'تصميم' : /^abstract-/i.test(name) ? 'تجريد' : 'رسومات';
+      const category = /^design-/i.test(name) ? 'تصميم' : /^abstract-/i.test(name) ? 'تجريد' : 'تصميم';
       artworks.push({ title: name.replace(/^(design|abstract)-/i, '').replace(/[-_]/g, ' '), category, src: file.download_url });
     }
     if (typeof render === 'function') render();
